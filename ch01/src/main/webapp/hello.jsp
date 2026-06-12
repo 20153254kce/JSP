@@ -6,8 +6,8 @@
 <title>Hello</title>
 </head>
 <body>
-	<p>hello jsp</p>
-	<p>hello jsp!</p>
-	<p>hello Busan</p>
+	<h3>Hello World!</h3>
+	<h3>Hello Jsp!</h3>
+	<h3>Hello Busan!</h3>
 </body>
 </html>
